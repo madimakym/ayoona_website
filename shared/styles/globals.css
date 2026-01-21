@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@import "animate.css";
+
+:root {
+    --primary-font: "Outfit", sans-serif;
+    --heading-font: "Outfit", sans-serif;
+}
+
+body {
+    font-family: "Outfit", sans-serif !important;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.container {
+    @apply lg:max-w-[1500px] mx-auto;
+}
+
+.input-control {
+    @apply !rounded-lg h-12 border-1 border-gray-400 bg-white hover:bg-white focus-within:bg-white shadow-[0px];
+}
+
+.input-control:focus {
+    @apply border-orange-500 ring-orange-500;
+}
+
+.input-control-sm {
+    @apply rounded-lg border-gray-400 h-10;
+}
+
+.input-control-sm:focus {
+    @apply border-orange-500 ring-orange-500;
+}
+
+.input-control-lg {
+    @apply rounded-lg border-gray-400 h-14;
+}
+
+.input-control-lg:focus {
+    @apply border-orange-500 ring-orange-500;
+}
+
+label {
+    @apply font-semibold text-gray-700 text-[14px] mb-2; 
+}
+
+.input-group {
+    @apply mb-6;
+}
+
+.select-item {
+    @apply hover:bg-white hover:border-gray-200 hover:border-1 border-1;
+}
+
+/* Button styles */
+.btn-primary {
+    color: #fff;
+    background: black;
+    height: 44px;
+    width: -webkit-fill-available;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+}
+
+.btn {
+    height: 48px;
+    width: -webkit-fill-available;
+}
+
+.btn-primary:hover {
+    background: #000000ad !important;
+}
+
+.btn-primary:focus {
+    background: black !important;
+}
+
+.btn-primary:disabled {
+    @apply opacity-60 cursor-not-allowed;
+}
+
+.btn-primary:disabled:hover {
+    @apply opacity-60 cursor-not-allowed;
+}
+
+.card {
+    @apply bg-gray-50 shadow-none border border-gray-200 rounded-[6px] px-3 py-3;
+}
+
+@config "../../tailwind.config.js";
